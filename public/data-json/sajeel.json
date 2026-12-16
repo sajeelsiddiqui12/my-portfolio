@@ -1,0 +1,55 @@
+{
+  "name": "Sajeel Siddiqui",
+  "role": "Frontend Developer",
+  "tagline": "I build thoughtful, accessible experiences for the web.",
+  "description": "I'm a frontend developer who enjoys turning ideas into clean, responsive websites and applications. I care about clear interfaces, maintainable code, and learning something new with every project.",
+  "image": "/profile.jpg",
+  "location": "Pakistan",
+  "socials": {
+    "github": "https://github.com/sajeelsiddiqui12",
+    "linkedin": "https://www.linkedin.com/in/sajeelsiddiqui12/",
+    "email": "sajeelsiddiqui12@gmail.com"
+  },
+  "skills": [
+    {
+      "id": 1,
+      "category": "Programming Languages",
+      "items": ["JavaScript", "HTML", "CSS"]
+    },
+    {
+      "id": 2,
+      "category": "Core CS Concepts",
+      "items": ["Object-Oriented Programming", "Data Structures", "Algorithms"]
+    },
+    {
+      "id": 3,
+      "category": "Databases",
+      "items": ["SQL", "MongoDB", "Data Modeling"]
+    },
+    {
+      "id": 4,
+      "category": "Frontend Development",
+      "items": ["React", "Responsive Design", "Tailwind CSS"]
+    },
+    {
+      "id": 5,
+      "category": "Backend Development",
+      "items": ["Node.js", "Express", "API Development"]
+    },
+    {
+      "id": 6,
+      "category": "Tools and Platforms",
+      "items": ["Git", "GitHub", "Visual Studio Code"]
+    },
+    {
+      "id": 7,
+      "category": "Web Technologies",
+      "items": ["REST APIs", "JSON", "HTTP"]
+    },
+    {
+      "id": 8,
+      "category": "Professional Skills",
+      "items": ["Problem Solving", "Communication", "Teamwork"]
+    }
+  ]
+}
